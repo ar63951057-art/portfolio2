@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hi arpu!!! , i'm sorry ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: pink;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3em;
+      color: red;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: red;
+      color: white;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    .message {
+      margin-top: 20px;
+      font-size: 22px;
+      color: darkred;
+      display: none;
+    }
+    .heart {
+      position: absolute;
+      font-size: 24px;
+      animation: float 4s linear infinite;
+    }
+    @keyframes float {
+      from { transform: translateY(100vh) scale(1); opacity: 1; }
+      to { transform: translateY(-10vh) scale(0.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Hi arpu!!! , i'm sorry ❤️</h1>
+  <h1>i love you more mera arpuuuuu</h1>
+  <h1>tera naam leti hi  dil mai ek pyara sa feel aata h 
+arpu… tu h to lagta h zindgi mai sab kuch real aata h 
+
+teri yaadein hi meri smile ki wajah bnti h 
+tu na ho to life adhuri si lgti hai 
+
+pata ni kaisa magic h tere words mai 
+arpu… tu mile to har dard disappear h </h1>
+  <button onclick="showMessage()">Click to Forgive</button>
+  <div class="message" id="msg">betu plx maaf kardo bachha ekk chotuu sa gift tumhare liye soonu i love you more mera arpuuuuu…</div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").style.display = "block";
+      setInterval(createHeart, 500);
+    }
+    function createHeart() {
+      let heart = document.createElement("div");
+      heart.innerHTML = "❤️";
+      heart.className = "heart";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 4000);
+    }
+  </script>
+</body>
+</html>
